@@ -18,6 +18,8 @@
 # 
 # 
 # 
+
+# %%
 def print_line(): #함수를 정의 한다 
     #pass  #파이썬은 함수가 되었던 아니면  for, if나 등등등 코드가 없이  if 조건식 {}
     print("="*30)
@@ -32,6 +34,7 @@ print_line()
 
 print( print_line() )
 
+# %%
 #1부터 N까지의 합계를 구하는 함수 만들기 
 def sigma(limit): #작은 프로그램 단위 입출력
     #limit : 매개변수, 매개체를 말한다. 함수 외부에서 함수 내부로 값을 전달하기 위한 목적
@@ -45,6 +48,7 @@ print( sigma(100) )
 print( sigma(1000) )
 print( sigma(10000) )
 
+# %%
 """
 과제1. 정수를 받아가서 짝수이면 True 짝수가 아니면 False를 반환하는 함수 
 
@@ -64,11 +68,15 @@ def isLeap(year):
         return True 
     return False 
 
+# %%
 for i in range(1, 11):
     print(f"{i} = {isEven(i)} ")  
 
+# %%
 print("윤년확인")
 for i in range(2000, 2026):
     print(f"{i} = {isLeap(i)}")
 
 
+
+# %%

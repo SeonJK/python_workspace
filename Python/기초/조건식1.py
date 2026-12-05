@@ -22,6 +22,21 @@ else:
 #               시간당급여액에 50%를 가산한다
 #   이름 근무시간 시간당급여   기본금액  수당   총액  
 #  홍길동  30     10000     300000  50000  350000
+# %%
+name = input("이름: ")
+time = int(input("근무시간: "))
+price = int(input("시간당급여액: "))
+extra_price = 0
+
+basic_price = time * price
+
+if time > 20:
+    extra_price = int((time - 20) * (price*0.5))
+
+total = basic_price + extra_price
+
+print("이름\t근무시간\t시간당급여\t기본금액\t수당\t총액")
+print(f"{name}\t{time}\t{price}\t{basic_price}\t{extra_price}\t{total}")
 
 
 
@@ -30,4 +45,4 @@ else:
 
 
 
-
+# %%
