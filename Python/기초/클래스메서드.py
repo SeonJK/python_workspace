@@ -9,11 +9,13 @@ class Book:
     @staticmethod
     def calculate_discount_price(price, rate):
         """정적 메서드: 단순 계산 로직, 클래스/인스턴스와 무관"""
+        print(f"정적 메서드에서 클래스 변수 접근{Book.total_books}")
         return price * (1 - rate)
 
     @classmethod
     def get_total_books(cls):
         """클래스 메서드: 클래스 변수 접근"""
+        print(f"클래스 메서드에서 클래스 변수 접근{cls.total_books}")
         return cls.total_books
 
 
